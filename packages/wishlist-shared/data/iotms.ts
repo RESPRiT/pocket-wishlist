@@ -4106,8 +4106,21 @@ export const iotms = [
     year: 2026,
     month: 11,
     speed_tier: 2,
+    aftercore_tier: 5,
     tradeable: false,
     type: "item",
     img: "acorndionbox.gif",
+  },
+  {
+    packaged_id: 12396,
+    packaged_name: "boxed Hell's Bell Choir",
+    opened_ids: 12397,
+    opened_names: "Hell's Bell Choir",
+    year: 2026,
+    month: 12,
+    aftercore_tier: 0, // TODO(scraper): aftercore_tier was a heuristic fallback, please verify
+    tradeable: false,
+    type: "item",
+    img: "hellsbellsbox.gif",
   },
 ];
