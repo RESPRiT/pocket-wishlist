@@ -4124,4 +4124,16 @@ export const iotms = [
     type: "item",
     img: "hellsbellsbox.gif",
   },
+  {
+    packaged_id: 12530,
+    packaged_name: "packaged pegasus petasus",
+    opened_ids: 12531,
+    opened_names: "pegasus petasus",
+    year: 2027,
+    month: 1,
+    tradeable: false,
+    type: "item",
+    equipment_slot: "hat",
+    img: "petasusbox.gif",
+  },
 ];
